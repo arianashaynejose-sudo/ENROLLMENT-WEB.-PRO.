@@ -1,0 +1,550 @@
+
+/* GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Roboto", Arial, sans-serif;
+    background: #f5f7fb;
+    color: #243247;
+    line-height: 1.7;
+}
+
+:root {
+    --navy: #122d4e;
+    --blue: #1e5a92;
+    --light-blue: #eaf3fc;
+    --gold: #d5a642;
+    --white: #ffffff;
+    --muted: #64748b;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+/* HEADER */
+
+.header {
+    background: var(--navy);
+    color: white;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.logo {
+    background: var(--gold);
+    color: var(--navy);
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    font-weight: 900;
+    font-size: 20px;
+}
+
+.brand h1 {
+    font-size: 22px;
+}
+
+.brand > div:last-child {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.brand h1 {
+    margin: 0;
+    font-size: 20px;
+    line-height: 1.2;
+}
+
+.brand p {
+    margin: 3px 0 0 0;
+    font-size: 12px;
+    line-height: 1.3;
+}
+
+.header-tag {
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    color: #f3d68d;
+}
+
+/* HERO */
+
+.hero {
+    background: linear-gradient(135deg, #122d4e, #245b91);
+    color: white;
+    text-align: center;
+    padding: 85px 20px;
+}
+
+.eyebrow {
+    color: var(--gold);
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.hero h2 {
+    font-size: clamp(30px, 5vw, 48px);
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: 0 auto 25px;
+    color: #dbe7f5;
+}
+
+.hero-btn {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--navy);
+    text-decoration: none;
+    font-weight: 700;
+    padding: 12px 24px;
+    border-radius: 10px;
+    transition: 0.2s;
+}
+
+.hero-btn:hover {
+    transform: translateY(-2px);
+}
+
+/* MAIN CONTENT */
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 60px 20px;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading h2 {
+    color: var(--navy);
+    margin: 10px 0;
+    font-size: 30px;
+}
+
+.section-heading p {
+    color: var(--muted);
+}
+
+/* STEP CARDS */
+
+.steps {
+    display: grid;
+    gap: 20px;
+}
+
+.step {
+    background: white;
+    border-radius: 16px;
+    border: 1px solid #e5eaf0;
+    box-shadow: 0 5px 18px rgba(20, 45, 80, 0.04);
+    padding: 26px;
+    display: grid;
+    grid-template-columns: 65px 1fr;
+    gap: 20px;
+    transition: 0.2s;
+}
+
+.step:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 24px rgba(20, 45, 80, 0.08);
+}
+
+.step-number {
+    background: var(--light-blue);
+    color: var(--blue);
+    border-radius: 14px;
+    width: 60px;
+    height: 60px;
+    display: grid;
+    place-items: center;
+    font-weight: 900;
+    font-size: 18px;
+}
+
+.step-content h3 {
+    color: var(--navy);
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.step-content p {
+    color: #526174;
+}
+
+.step-content ul {
+    margin: 12px 0 0 22px;
+    color: #526174;
+}
+
+.visual {
+    margin-top: 18px;
+    min-height: 90px;
+    border-radius: 12px;
+    background: #f4f8fc;
+    display: grid;
+    place-items: center;
+    font-size: 40px;
+}
+
+/* BUTTONS */
+
+.primary-btn,
+.secondary-btn {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 10px;
+    font-weight: 700;
+    margin-top: 15px;
+    transition: 0.2s;
+}
+
+.primary-btn {
+    background: var(--blue);
+    color: white;
+}
+
+.primary-btn:hover {
+    background: var(--navy);
+}
+
+.secondary-btn {
+    background: var(--light-blue);
+    color: var(--blue);
+}
+
+.secondary-btn:hover {
+    background: #d8e8f7;
+}
+
+/* TERMS & AGREEMENT */
+
+.agreement-section {
+    margin-top: 70px;
+    padding: 35px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 5px 18px rgba(20, 45, 80, 0.05);
+}
+
+.agreement-section h2 {
+    color: var(--navy);
+    margin: 10px 0;
+    font-size: 28px;
+}
+
+.agreement-section > p {
+    color: var(--muted);
+}
+
+.agreement-box {
+    background: #f4f8fc;
+    padding: 18px;
+    border-radius: 12px;
+    margin-top: 25px;
+}
+
+.check-label {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    cursor: pointer;
+}
+
+.check-label input {
+    margin-top: 7px;
+    accent-color: var(--blue);
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+}
+
+/* SIGNATURE PAD */
+
+.signature-container {
+    margin-top: 30px;
+}
+
+.signature-container h3 {
+    color: var(--navy);
+    margin-bottom: 8px;
+}
+
+.signature-container p {
+    color: var(--muted);
+    margin-bottom: 12px;
+}
+
+#signaturePad {
+    width: 100%;
+    height: 220px;
+    display: block;
+    background: white;
+    border: 2px dashed #9aafc4;
+    border-radius: 12px;
+    touch-action: none;
+    cursor: crosshair;
+}
+
+.signature-actions {
+    margin-bottom: 20px;
+}
+
+.signature-container label {
+    display: block;
+    margin-top: 18px;
+    font-weight: 600;
+}
+
+.signature-container input[type="text"],
+.signature-container input[type="date"] {
+    width: 100%;
+    padding: 13px;
+    margin-top: 8px;
+    border: 1px solid #d6deea;
+    border-radius: 10px;
+    font: inherit;
+}
+
+.submit-btn {
+    width: 100%;
+    margin-top: 25px;
+}
+
+.message {
+    margin-top: 15px;
+    font-weight: 600;
+}
+
+/* TERMS MODAL */
+
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(7, 20, 39, 0.72);
+    z-index: 999;
+    padding: 20px;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal.show {
+    display: flex;
+}
+
+.modal-content {
+    background: white;
+    width: 100%;
+    max-width: 650px;
+    border-radius: 18px;
+    padding: 30px;
+    position: relative;
+    max-height: 90vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.modal-content h2 {
+    color: var(--navy);
+    margin: 10px 0 20px;
+}
+
+.close-btn {
+    position: absolute;
+    right: 20px;
+    top: 15px;
+    background: none;
+    border: none;
+    font-size: 32px;
+    color: #68778b;
+}
+
+.terms-scroll {
+    overflow-y: auto;
+    padding-right: 8px;
+}
+
+.terms-scroll h3 {
+    color: var(--blue);
+    font-size: 16px;
+    margin: 15px 0 5px;
+}
+
+.terms-scroll p {
+    color: #526174;
+}
+
+.notice {
+    background: #fff7e7;
+    color: #7a5815 !important;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+.modal-agree {
+    width: 100%;
+}
+
+/* FOOTER */
+
+footer {
+    background: var(--navy);
+    color: #dbe7f5;
+    text-align: center;
+    padding: 25px;
+    font-size: 13px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 650px) {
+    .header {
+        padding: 15px 5%;
+    }
+
+    .header-tag {
+        display: none;
+    }
+
+    .hero {
+        padding: 60px 20px;
+    }
+
+    .container {
+        padding: 40px 15px;
+    }
+
+    .step {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+
+    .step-number {
+        width: 50px;
+        height: 50px;
+    }
+
+    .agreement-section {
+        padding: 22px;
+    }
+
+    .modal-content {
+        padding: 22px;
+    }
+}
+
+/* USER AGREEMENT CHECKBOX SPACING */
+
+.agreement-box h3 {
+    color: var(--navy);
+    margin-bottom: 10px;
+}
+
+.agreement-box .check-label {
+    margin-top: 15px;
+}
+
+.agreement-box .check-label span {
+    font-size: 14px;
+}
+
+.agreement-box .check-label input {
+    cursor: pointer;
+}
+
+.welcome {
+    background-image: url('images/EPL-IMG,png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    min-height: 450px;
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+}
+
+/* LOGO BOX */
+.logo {
+    width: 45px;
+    height: 45px;
+
+    background-color: #f2bd43;
+    border-radius: 10px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+/* LOGO CONTAINER */
+.logo {
+    width: 70px;
+    height: 70px;
+    background-color: #f2bd43;
+    border-radius: 60px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+/* IMAGE INSIDE THE LOGO BOX */
+.logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 0px;
+    display: block;
+}
+
+/* KEEP LOGO AND TEXT BESIDE EACH OTHER */
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
