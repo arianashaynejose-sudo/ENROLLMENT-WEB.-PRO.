@@ -575,50 +575,89 @@ footer {
 
 /* STEP 1 */
 .step-1-img {
-    width: 300px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 100%;
+    height: auto;
 }
 
 /* STEP 2 */
 .step-2-img {
-    width: 300px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 100%;
+    height: auto;
 }
 
 /* STEP 3 */
 .step-3-img {
-    width: 300px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 100%;
+    height: auto;
 }
 
 /* STEP 4 */
 .step-4-img {
-    width: 300px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 100%;
+    height: auto;
 }
 
 /* STEP 5 */
 .step-5-img {
-    width: 300px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 100%;
 }
 
 /* STEP 6 */
 .step-6-img {
-    width: 300px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 100%;
+    height: auto;
 }
 
 /* STEP 7 */
 .step-7-img {
-    width: 300px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 100%;
+    height: auto;
 }
 
 /* STEP 8 */
 .step-8-img {
-    width: 300px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 100%;
+    height: auto;
 }
 
 /* STEP 9 */
 .step-9-img {
-    width: 300px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 100%;
+    height: auto;
 }
 
 /* STEP 10 */
 .step-10-img {
-    width: 300px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 100%;
+    height: auto;
 }
